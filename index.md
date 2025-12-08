@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am a doctoral student in the NLP Laboratory of Fudan University. Before this, I obtained the bachelor's degree from the School of Computer Science and Technology at Shandong University.
 
 ## Research Interests
 
